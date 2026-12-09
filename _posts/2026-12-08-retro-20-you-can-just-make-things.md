@@ -9,6 +9,8 @@ image:
 
 I've been half-writing this for a week, and started feeling annoyed that I hadn't posted it "in time," but what even is that? What commitment am I breaking here? Absurd. Anyway, welcome to the "half of November and some of December" retro.
 
+(If you're reading this on the blog or via RSS and want to receive email updates instead, [you can](https://buttondown.com/ruhee)!)
+
 ### Some recent thoughts
 
 This past week I had the great pleasure of seeing one of my favourite bands right now, Wild Pink, touring my [favourite album of the year](https://wildpink.bandcamp.com/album/still-coming-down). Here is a bad photo to commemorate the moment:
